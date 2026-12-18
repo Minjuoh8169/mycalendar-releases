@@ -1,9 +1,9 @@
 {
-  "version": "1.13.4",
-  "file": "app-1.13.4.asar",
-  "size": 2902788,
-  "sha256": "a4227ba3dec88f102f4148599b9036689ae7e5adcef45cdc3e4f48bc29d8658d",
+  "version": "1.13.5",
+  "file": "app-1.13.5.asar",
+  "size": 2903172,
+  "sha256": "c683808c093ca7699e8d34a9c083f992d99d8c5e79eb8d8acca98b7d424cb8b7",
   "electron": "33.2.1",
-  "notes": "일정 저장 오류(Required) 수정",
-  "date": "2026-12-18T04:57:40.435Z"
+  "notes": "일정 수정 오류(Invalid start time) 수정",
+  "date": "2026-12-18T05:00:00.213Z"
 }
