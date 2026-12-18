@@ -1,9 +1,9 @@
 {
-  "version": "1.13.5",
-  "file": "app-1.13.5.asar",
-  "size": 2903172,
-  "sha256": "c683808c093ca7699e8d34a9c083f992d99d8c5e79eb8d8acca98b7d424cb8b7",
+  "version": "1.13.6",
+  "file": "app-1.13.6.asar",
+  "size": 2903693,
+  "sha256": "22f46b8e0b0d16a75ae5b0d596db1423f50522b647749057959d9fcaa18964ed",
   "electron": "33.2.1",
-  "notes": "일정 수정 오류(Invalid start time) 수정",
-  "date": "2026-12-18T05:00:00.213Z"
+  "notes": "타임라인은 시작된 것만 · 브리핑에 내일 시작 · 업데이트 확인 빨라짐",
+  "date": "2026-12-18T05:54:46.487Z"
 }
